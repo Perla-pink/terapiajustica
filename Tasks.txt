@@ -6,3 +6,4 @@
 - "o que a senhora fala nao se escreve", "telhado de vidro", "pau que bate em chico bate em francisco"
 - os crimes jonas lelo -> corrigir isso
 - "Temos áudios de quando o Marcão disse até para policiais" - corrigir q ele fez isso tb pq ela quis visitar a mae
+- recover domain: https://github.com/PartidoVelho/terapiajustica.com.br
